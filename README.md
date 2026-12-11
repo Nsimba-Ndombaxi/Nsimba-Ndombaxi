@@ -9,3 +9,9 @@ Valorizo a colaboração, a comunicação clara e a criatividade. Estou aberto a
 <p align="left">
   <img src="https://skillicons.dev/icons?i=html,css,js,php,mysql,laravel" alt="HTML, CSS, JavaScript, PHP, MySQL e Laravel" />
 </p>
+
+### 🔧 Ferramentas
+
+<p align="left">
+  <img src="https://skillicons.dev/icons?i=git,github,vscode,postman" alt="Git, GitHub, Visual Studio Code e Postman" />
+</p>
