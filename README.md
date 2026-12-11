@@ -1,3 +1,11 @@
-Sou **Nsimba Ndombaxi**, desenvolvedor em formação e apaixonado por tecnologia. Trabalho com **HTML, CSS, JavaScript, PHP, MySQL e Laravel**, e estou sempre aprendendo novas ferramentas e formas de criar soluções úteis.
+## Olá! Sou Nsimba Ndombaxi 👋
 
-Também valorizo o **trabalho em equipe**, a boa comunicação, a criatividade e a vontade de enfrentar novos desafios. Quero continuar evoluindo como profissional, participar de projetos inspiradores e construir uma carreira de impacto na tecnologia. 
+Sou desenvolvedor web em formação, interessado em criar soluções digitais funcionais e acessíveis. Atualmente, trabalho com **HTML, CSS, JavaScript, PHP, MySQL e Laravel**, e sigo aprimorando minhas habilidades por meio de estudos e projetos práticos.
+
+Valorizo a colaboração, a comunicação clara e a criatividade. Estou aberto a novos desafios e oportunidades para contribuir com projetos, aprender com outras pessoas e crescer na área de tecnologia.
+
+### 🛠️ Tecnologias
+
+<p align="left">
+  <img src="https://skillicons.dev/icons?i=html,css,js,php,mysql,laravel" alt="HTML, CSS, JavaScript, PHP, MySQL e Laravel" />
+</p>
